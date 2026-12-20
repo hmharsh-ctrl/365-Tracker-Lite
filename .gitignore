@@ -1,0 +1,17 @@
+# Personal database - NEVER upload
+tracker.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Python files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.streamlit/secrets.toml
