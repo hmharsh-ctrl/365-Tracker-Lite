@@ -4,7 +4,7 @@ tracker.db
 *.sqlite
 *.sqlite3
 
-# Python files
+# Python
 __pycache__/
 *.pyc
 
